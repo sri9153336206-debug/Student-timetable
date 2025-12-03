@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Class Schedule</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        box-sizing: border-box;
+    }
+    .header {
+        height: 10vh;
+        background: yellow;
+        padding: 20px;
+        text-align: center;
+        font-weight: bold;
+    }
+    .header h1 {
+        font-size: 32px;
+        margin: 5px;
+    }
+    .header h2 {
+        font-size: 24px;
+        margin: 5px;
+    }
+    table {
+        width: 100%;
+        height: 85vh;
+        border-collapse: collapse;
+        text-align: center;
+        box-sizing: border-box;
+    }
+    th, td {
+        border: 1px solid #ccc;
+        padding: 10px;
+    }
+    thead th {
+        background: #ffe8b5;
+        font-size: 20px;
+    }
+    .time {
+        background: #ffe8b5;
+        font-weight: bold;
+    }
+    .break {
+        background: yellow;
+        font-size: 22px;
+        font-weight: bold;
+    }
+    .teacher {
+        font-size: 14px;
+        display: block;
+        color: #333;
+    }
+</style>
+</head>
+<body>
+    
+    <div class="header">
+        <h1>CLASS SCHEDULE</h1>
+        <h2>B.Tech 1st Semester</h2>
+    </div>
+    
+    <table>
+
+        <thead>
+            <tr>
+                <th>Timing</th>
+                <th>Monday</th>
+                <th>Tuesday</th>
+                <th>Wednesday</th>
+                <th>Thursday</th>
+                <th>Friday</th>
+            </tr>
+        </thead>
+
+        <tbody>
+        
+            <tr>
+                <th class="time">9:00 – 10:00</th>
+                <td>Mathematics for AI/ML <span class="teacher">Sanjay Sir</span></td>
+                <td>HTML & CSS <span class="teacher">Nitish Sir</span></td>
+                <td>Mathematics for AI/ML <span class="teacher">Sanjay Sir</span></td>
+                <td>JavaScript <span class="teacher">Nitish Sir</span></td>
+                <td>Mathematics for AI/ML <span class="teacher">Sanjay Sir</span></td>
+            </tr>
+            
+            <tr>
+                <th class="time">10:00 – 11:00</th>
+                <td>English Communication Skills <span class="teacher">Akanksha Ma’am</span></td>
+                <td>Mathematics for AI/ML <span class="teacher">Sanjay Sir</span></td>
+                <td>English Communication Skills <span class="teacher">Akanksha Ma’am</span></td>
+                <td>Mathematics for AI/ML <span class="teacher">Sanjay Sir</span></td>
+                <td>English Communication Skills <span class="teacher">Akanksha Ma’am</span></td>
+            </tr>
+            
+            <tr>
+                <th class="time">11:00 – 12:00</th>
+                <td>Python <span class="teacher">Nashit Sir</span></td>
+                <td>JavaScript <span class="teacher">Nitish Sir</span></td>
+                <td>Python <span class="teacher">Nashit Sir</span></td>
+                <td>HTML & CSS <span class="teacher">Nitish Sir</span></td>
+                <td>Python <span class="teacher">Nashit Sir</span></td>
+            </tr>
+            
+            <tr>
+                <th class="time">12:00 – 12:30</th>
+                <td colspan="5" class="break">Break</td>
+            </tr>
+            
+            <tr>
+                <th class="time">12:30 – 1:30 <div class="teacher">Self-Learning Session</div></th>
+                <td>GFG Learning / Quiz</td>
+                <td>Word Power Made Easy</td>
+                <td>GFG Learning / Quiz</td>
+                <td>Novel Reading</td>
+                <td>Typing Practice</td>
+            </tr>
+            
+            <tr>
+                <th class="time">1:30 onwards</th>
+                <td colspan="5">Working on Project</td>
+            </tr>
+        </tbody>
+
+    </table>
+
+</body>
+</html>
